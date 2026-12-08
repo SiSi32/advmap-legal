@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>ADVMAP — Novità</title>
+<meta name="description" content="La cronologia degli aggiornamenti dell'app, dal più recente al meno recente." />
+<meta name="theme-color" content="#0B0C0D" />
+<link rel="canonical" href="https://advmap.sisilab.app/it/updates.html" />
+<link rel="alternate" hreflang="fr" href="https://advmap.sisilab.app/updates.html" />
+<link rel="alternate" hreflang="en" href="https://advmap.sisilab.app/en/updates.html" />
+<link rel="alternate" hreflang="es" href="https://advmap.sisilab.app/es/updates.html" />
+<link rel="alternate" hreflang="it" href="https://advmap.sisilab.app/it/updates.html" />
+<link rel="alternate" hreflang="de" href="https://advmap.sisilab.app/de/updates.html" />
+<style>
+  /* Polices servies par le site lui-même : aucun appel à un tiers. */
+  @font-face { font-family: 'Barlow'; font-style: normal; font-weight: 500; font-display: swap; src: url('../fonts/barlow-500.woff2') format('woff2'); }
+  @font-face { font-family: 'Barlow'; font-style: normal; font-weight: 600; font-display: swap; src: url('../fonts/barlow-600.woff2') format('woff2'); }
+  @font-face { font-family: 'Barlow'; font-style: normal; font-weight: 700; font-display: swap; src: url('../fonts/barlow-700.woff2') format('woff2'); }
+  @font-face { font-family: 'Exo 2'; font-style: normal; font-weight: 600 800; font-display: swap; src: url('../fonts/exo2.woff2') format('woff2'); }
+  :root { color-scheme: dark; --bg: #0B0C0D; --tile: #141518; --line: #2A2B2E; --ink: #F5F4F1; --ink2: #A9A99C; --ink3: #74757A; --orange: #FF6A00; --display: 'Exo 2', 'Barlow', -apple-system, BlinkMacSystemFont, sans-serif; }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg) url('../terrain.svg') center top / 960px 960px; color: var(--ink); font-family: 'Barlow', -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 500; line-height: 1.55; }
+  a { color: inherit; }
+  .wrap { max-width: 760px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+  header { padding-block: calc(22px + env(safe-area-inset-top, 0px)) 0; }
+  .bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+  .brand img { display: block; height: 16px; width: auto; }
+  .back { color: var(--ink2); font-weight: 600; font-size: 0.92rem; text-decoration: none; border: 1px solid var(--line); border-radius: 999px; padding: 7px 14px; background: var(--tile); }
+  .back:hover { color: var(--ink); border-color: var(--orange); }
+  h1 { font-family: var(--display); font-weight: 800; font-size: clamp(2rem, 7vw, 2.9rem); line-height: 1.08; letter-spacing: 0.01em; margin: 44px 0 10px; text-wrap: balance; }
+  .lead { color: var(--ink2); font-size: 1.05rem; margin: 0; max-width: 34em; }
+  main { padding-block: 34px 60px; }
+  .rel { position: relative; background: rgba(19, 20, 23, 0.9); border: 1px solid var(--line); border-radius: 20px; padding: 20px 22px 18px; }
+  .rel + .rel { margin-top: 14px; }
+  .rel:first-child { border-color: rgba(255, 106, 0, 0.45); }
+  .rel h2 { font-family: var(--display); font-weight: 700; font-size: 1.25rem; margin: 0; }
+  .rel:first-child h2 { color: var(--orange); }
+  .date { color: var(--ink3); font-weight: 600; font-size: 0.86rem; margin: 2px 0 0; }
+  .rel ul { margin: 12px 0 0; padding-left: 1.15em; }
+  .rel li { color: var(--ink); }
+  .rel li + li { margin-top: 6px; }
+  .rel li::marker { color: var(--orange); }
+  footer { border-top: 1px solid var(--line); background: rgba(11, 12, 13, 0.9); padding: 30px 0 calc(30px + env(safe-area-inset-bottom, 0px)); color: var(--ink3); font-size: 0.8rem; }
+  footer .wrap > * + * { margin-top: 12px; }
+  footer p { margin: 0; }
+  .flinks { display: flex; flex-wrap: wrap; gap: 6px 18px; color: var(--ink2); font-size: 0.88rem; }
+  .flinks a { text-underline-offset: 3px; }
+  .flinks a[aria-current] { color: var(--ink); text-decoration: none; font-weight: 600; }
+</style>
+</head>
+<body>
+<header class="wrap">
+  <div class="bar">
+    <a class="brand" href="./" aria-label="ADVMAP"><img src="../advmap-wordmark.svg" width="1736" height="160" alt="ADVMAP" /></a>
+    <a class="back" href="./">Home</a>
+  </div>
+  <h1>Novità</h1>
+  <p class="lead">La cronologia degli aggiornamenti dell'app, dal più recente al meno recente.</p>
+</header>
+<main class="wrap">
+    <article class="rel">
+      <h2>Versione 1.167</h2>
+      <p class="date"><time datetime="2026-12-01">1 dicembre 2026</time></p>
+      <ul>
+        <li>Social: ogni post ha ora un pulsante «Segnala».</li>
+        <li>Modalità guanti: tornano i pulsanti + / − della mappa, a sinistra dello schermo.</li>
+        <li>La scheda «In sella» porta ora il logo ADVMAP. Corretti alcuni piccoli difetti di visualizzazione.</li>
+      </ul>
+    </article>
+    <article class="rel">
+      <h2>Versione 1.166</h2>
+      <p class="date"><time datetime="2026-11-30">30 novembre 2026</time></p>
+      <ul>
+        <li>Impostazioni: un menu breve, ogni argomento nella sua pagina. In «Navigazione», il pulsante «Personalizza» regola le informazioni di un layout, e «Orizzontale» lo mostra con il telefono in orizzontale.</li>
+        <li>Navigazione: l'app non si blocca più quando ruoti il telefono. I pulsanti + / − della mappa sono stati rimossi: pizzica la mappa per lo zoom, da fermo.</li>
+      </ul>
+    </article>
+    <article class="rel">
+      <h2>Versione 1.165</h2>
+      <p class="date"><time datetime="2026-11-27">27 novembre 2026</time></p>
+      <ul>
+        <li>Mappa: la barra in basso è trasparente, la mappa si vede sotto.</li>
+      </ul>
+    </article>
+    <article class="rel">
+      <h2>Versione 1.164</h2>
+      <p class="date"><time datetime="2026-11-27">27 novembre 2026</time></p>
+      <ul>
+        <li>Navigazione: nella scheda «Mappa», scegli i punti mostrati sulla mappa (distributori, acqua, passi, guadi…). La scelta vale anche sullo schermo del veicolo.</li>
+      </ul>
+    </article>
+    <article class="rel">
+      <h2>Versione 1.163</h2>
+      <p class="date"><time datetime="2026-11-28">28 novembre 2026</time></p>
+      <ul>
+        <li>Pubblicare un percorso: il pulsante «Proponi una descrizione» scrive un testo con i dati del tuo percorso. Puoi modificarlo.</li>
+      </ul>
+    </article>
+    <article class="rel">
+      <h2>Versione 1.162</h2>
+      <p class="date"><time datetime="2026-11-27">27 novembre 2026</time></p>
+      <ul>
+        <li>Mappa: meno dati da scaricare all'apertura. Il tracciato di un percorso compare quando lo tocchi.</li>
+        <li>Ricerca: trova i percorsi pubblici per nome o regione.</li>
+        <li>Privacy: informativa aggiornata (versione 1.21), su ciò che la mappa invia al nostro server. Nessun nuovo consenso richiesto.</li>
+      </ul>
+    </article>
+    <article class="rel">
+      <h2>Versione 1.161</h2>
+      <p class="date"><time datetime="2026-11-26">26 novembre 2026</time></p>
+      <ul>
+        <li>Guidare in gruppo: un messaggio rapido ora parte anche da fermo, e la tua posizione viene inviata al gruppo appena inizia la condivisione.</li>
+        <li>Guidare in gruppo: la condivisione non dovrebbe più interrompersi quando si inviano più messaggi di seguito. La posizione di ciascuno viene aggiornata ogni 10 secondi circa.</li>
+      </ul>
+    </article>
+    <article class="rel">
+      <h2>Versione 1.160</h2>
+      <p class="date"><time datetime="2026-11-25">25 novembre 2026</time></p>
+      <ul>
+        <li>Guidare in gruppo: chi ha creato il gruppo può scegliere un percorso in un secondo momento, o cambiarlo. Se è pubblico, i membri lo vedono riaprendo la schermata del gruppo.</li>
+        <li>Novità: dopo un aggiornamento, una piccola finestra riassume i cambiamenti. Una sezione «In arrivo» presenta i nostri progetti.</li>
+        <li>Pubblicare un percorso: è riconosciuto come anello solo se partenza e arrivo distano meno di 2 km.</li>
+      </ul>
+    </article>
+    <article class="rel">
+      <h2>Versione 1.159</h2>
+      <p class="date"><time datetime="2026-11-23">23 novembre 2026</time></p>
+      <ul>
+        <li>Condizioni d'uso (versione 1.6) e informativa sulla privacy (versione 1.20) aggiornate per il lancio di ADVMAP: abbonamento Premium e offerta di lancio, schermo del veicolo con Apple CarPlay e Android Auto, decisioni di moderazione motivate, messaggi privati tra persone che si seguono a vicenda. Ti viene chiesto di nuovo il tuo consenso. Note legali completate: software open source, fonti delle nostre mappe, punto di contatto.</li>
+      </ul>
+    </article>
+</main>
+<footer>
+  <div class="wrap">
+    <p class="flinks"><a href="../terms.en.html">Termini (in inglese)</a><a href="../privacy.en.html">Privacy (in inglese)</a><a href="../legal-notice.en.html">Note legali (in inglese)</a><a href="mailto:advmap@sisilab.app">Contatti</a></p>
+    <p class="flinks"><a href="https://www.instagram.com/advmap_app" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/advmapapp" target="_blank" rel="noopener">Facebook</a><a href="https://www.tiktok.com/@advmap_app" target="_blank" rel="noopener">TikTok</a><a href="https://www.youtube.com/@ADVMAP_app" target="_blank" rel="noopener">YouTube</a></p>
+    <p class="flinks"><a href="../updates.html" lang="fr" hreflang="fr">Français</a><a href="../en/updates.html" lang="en" hreflang="en">English</a><a href="../es/updates.html" lang="es" hreflang="es">Español</a><a href="../it/updates.html" lang="it" hreflang="it" aria-current="page">Italiano</a><a href="../de/updates.html" lang="de" hreflang="de">Deutsch</a></p>
+    <p>© 2026 SiSiLab. Tutti i diritti riservati.</p>
+  </div>
+</footer>
+</body>
+</html>
